@@ -1,0 +1,104 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #f4f4f4;
+  padding: 2rem;
+  color: #333;
+}
+
+.container {
+  max-width: 600px;
+  margin: auto;
+  background: #fff;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.1);
+}
+
+h1 {
+  text-align: center;
+  color: #007acc;
+}
+
+.file-group {
+  margin-bottom: 1.5rem;
+}
+
+label {
+  font-weight: bold;
+}
+
+input[type="file"],
+input[type="text"] {
+  width: 100%;
+  padding: 0.5rem;
+  margin-top: 0.3rem;
+  margin-bottom: 0.6rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+button {
+  width: 49%;
+  padding: 0.8rem;
+  font-size: 1rem;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  margin-top: 1rem;
+  transition: 0.2s ease;
+}
+
+#connect {
+  background-color: #007acc;
+  color: #fff;
+}
+
+#flash {
+  background-color: #28a745;
+  color: #fff;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+#log {
+  background: #000;
+  color: #0f0;
+  padding: 1rem;
+  height: 250px;      /* ขยายกรอบให้สูงขึ้น */
+  min-height: 250px;  /* กันมันหด */
+  width: 100%;        /* ให้เต็ม container */
+  overflow-y: auto;
+  border-radius: 10px;
+  margin-top: 1rem;
+  font-family: monospace;
+  resize: none;       /* กันผู้ใช้ลากย่อขยาย */
+}
+
+select {
+  width: 100%;
+  padding: 0.5rem;
+  margin-top: 0.3rem;
+  margin-bottom: 0.6rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background-color: #fff;
+}
+
+progress {
+  appearance: none;
+  -webkit-appearance: none;
+  border-radius: 8px;
+  background-color: #eee;
+}
+
+progress::-webkit-progress-bar {
+  background-color: #eee;
+  border-radius: 8px;
+}
+
+progress::-webkit-progress-value {
+  background-color: #007acc;
+  border-radius: 8px;
+}
